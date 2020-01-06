@@ -164,8 +164,6 @@ This Guide assumes use of the git command line interface. GUI users should follo
 git clone https://github.com/defense-travel-management-office/dtmo-hugo.git
 ```
 
-(**This URL will change as soon as the code is moved over to the DTMO Github organization**)
-
 to check out the main branch (add `--mirror` to automatically get [all of the branches](https://stackoverflow.com/questions/3959924/whats-the-difference-between-git-clone-mirror-and-git-clone-bare) as well. If you don't use `--mirror` you can always get remote branches later with `git checkout --track origin/my-remote-branch-name`). `cd` into that directory. You'll know you're in the right place when you see a directory layout like this:
 
 ```
