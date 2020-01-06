@@ -27,6 +27,8 @@ In addition to using Github for its tight integration with Federalist, Github is
 
 As developers, you are more likely to interact with Github via the git command line interface. However, Github's [issue tracking](https://guides.github.com/features/issues/) and [pull request](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests)/[code review](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-request-reviews) workflows are tremendously useful in keeping a sane codebase.
 
+The current default branch for the DTMO repo is `master`. There are trade-offs to this to this that may be worth considering. See the [tech todos](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/Tech-Todos) for more.
+
 ## Hugo and Static HTML sites
 
 The DTMO site is entirely static HTML/CSS/JS with no back-end database. Content is stored in markdown files, making it easily editable by non-technical users, and then compiled into HTML templates and deployed to cloud.gov through Federalist. In addition to supporting this simple publishing workflow, static sites can be faster, and more secure than database-backed sites, among other advantages.
@@ -159,7 +161,7 @@ For development work, it is much easier to work with the code locally on your ow
 This Guide assumes use of the git command line interface. GUI users should follow whatever workflow their tool provides for interacting with remotes. To get the site's code, you will need to clone it from github. Just run:
 
 ```
-git clone https://github.com/18F/dtmo-hugo.git
+git clone https://github.com/defense-travel-management-office/dtmo-hugo.git
 ```
 
 (**This URL will change as soon as the code is moved over to the DTMO Github organization**)
