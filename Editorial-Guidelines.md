@@ -1,6 +1,6 @@
 If you’re writing travel content for the DTMO website, this guide is for you. It will help you create content that’s accurate, informative, and engaging for travelers and other DTMO site users.
 
-For grammar questions that aren’t covered in this guide, defer to the Associated Press Stylebook (AP Style). For any other content questions, contact TK. 
+For grammar questions that aren’t covered in this guide, defer to the Associated Press Stylebook (AP Style). 
 
 Note: This guide applies to content primarily intended for travelers. Certain legal documents or content that’s more technical in nature may follow different guidelines. 
 
