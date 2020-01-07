@@ -1,3 +1,14 @@
 Welcome to the dtmo-hugo wiki!
 
 This is where you'll find training documentation and resources for the DTMO website team. 
+
+Here are some things you'll find here:
+
+- [Project Glossary](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/Project-Glossary)
+- [Developer Guide](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/Developer-Guide)
+- [Editorial Guidelines](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/Editorial-Guidelines)
+- Page Template Cheat Sheets: ([Handbook Page](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/Handbook-Page-Cheat-Sheet) & [Landing Page](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/Landing-Page-Cheat-Sheet)) 
+- [Mural Inventory](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/Mural-Inventory)
+- Remaining To-dos 
+
+_Please add to the list as you create more pages!_
