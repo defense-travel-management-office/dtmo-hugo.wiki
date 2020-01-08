@@ -39,7 +39,7 @@ _Example: Constructed travel is when you'd prefer to take a different mode of tr
 # Critical timely info
 
 ```
-{{% alert heading="You may need to validate your profile first" type="warning" %}}
+{{% alert heading="This is the alert heading text" type="warning" %}}
 Here's the short code for the alert box.
 {{% /alert %}}
 ```
@@ -120,7 +120,7 @@ Most links will go to TRAX. <br/>
 # Last updated
 
 ```
-### Last updated
+### Last updated on 01-08-20.
 ```
 
 When you update the date in the front matter (at the very top) this date will automagically update. 
