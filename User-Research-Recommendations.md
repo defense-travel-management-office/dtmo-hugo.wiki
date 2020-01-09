@@ -8,7 +8,7 @@ Continue interviewing Travelers and DTAs, LDTAs, but also expand to Vendors, AOs
 
 ### How and where to recruit?
 
-We were only able to interview a small portion of the folks we contacted in round 2 of our research — that many were enthusiastic to participate — so start there. It will build a good relationship with your audience to show them that you're following up and are including them (or at least trying your best to). You have many people who WANT to participate in your research, which is exciting — it’s not always the case! 
+So many people were enthusiastic to participate in round 2 of our user research, we were only able to interview a small portion of the folks we contacted — so start there. It will build a good relationship with your audience to show them that you're following up and are including them (or at least trying your best to). You have many people who WANT to participate in your research, which is exciting — it’s not always the case! 
 
 If you need more or are having a hard time recruiting a particular type of website visitor, consider: do you have lists of emails (eg. for vendors) you can contact? Also try snowball sampling from the folks you do speak with.
 
@@ -18,17 +18,18 @@ If you need more or are having a hard time recruiting a particular type of websi
 
 This includes website analytics, call center reports, analysis of site feedback submissions, and any other sources you may have.
 
-### Related: simplify forms on your site to just a couple of forms: Report an error, and Send feedback.
+### Related: simplify forms on your site to just a couple of forms: _Report an error_, and _Send feedback_.
 
 There are many forms in different places referred to in different ways — consolidate and streamline, and separate out error reporting.
 
 * Log and track error reports in an bug tracker so you can ensure that items with clear and easy fixes are being addressed in a timely fashion.
 * Also log and track feedback in a systematic way. Classify items as errors as needed; but also, regularly analyze the feedback (who’s it from? what’s their context? what are they trying to do?) to help inform the direction you take in your qualitative research and bolster your findings. This is a mix of quant and qual analysis (ie. some amount of analysis of what people have written to categorize it and identify patterns).
 
+***
+**DOD traveler and traveler support experiences can get complicated. Focus your efforts by honing in on the most frequent type of _traveler_, and the most frequent type of _travel_, to start.**
 
-**DOD traveler and traveler support experiences can get complicated. Focus your efforts by honing in on the most frequent type of traveler, and the most frequent type of travel, to start.**
-
-**But also make time to interview some extremes. Designing for the extreme often ends up serving common site visitors as well.**
+**But, also make time to interview some extremes. Designing for the extreme situation often ends up serving common site visitors as well.**
+***
 
 
 ## 3. Leverage these artifacts in multiple ways
@@ -36,9 +37,9 @@ There are many forms in different places referred to in different ways — conso
 ### A. Use it to help you identify high priority areas for improvement that would most benefit the people you support
 
 By looking across an experience based on qualitative research, you can identify:
-* Gaps or drops between touchpoints that are often places where problems occur but go unnoticed
-* Contextual needs that weren’t evident when considered in isolation, or when based only on surveys or feedback forms
-* **Holistic solutions that address the overall experience or root problem** and can potentially replace several isolated or piecemeal efforts
+* Gaps or drops between touchpoints that are often places where problems occur but go unnoticed,
+* Contextual needs that weren’t evident when considered in isolation, or when based only on surveys or feedback forms, and
+* **Holistic solutions that address the overall experience or root problem** and can potentially replace several isolated or piecemeal efforts.
 
 ### B. Use it to socialize this deeper understanding of the people you support, throughout your org
 
@@ -46,11 +47,17 @@ Print out and post the personas and journey maps in hallways — they’re often
 
 ## 4. Conduct research and testing upon launching the beta site and as you build out more features
 
-**Who should you test with, and how should you find them? It depends! — on what you want to learn.**
+
+***
+**Who should you test with, and how should you find them?**
+
+**It depends! — on what you want to learn.**
+
+***
 
 ### Want to learn what people are using on the beta site and why, and any issues they’re having?
 
-You want people who really are using the beta site. Recruit participants for this kind of testing via a link on the beta site to a separate form than the one on the current site. Screen participants to make sure they’ve actually used the site (but don’t make it obvious that’s what you’re asking when screening — otherwise, people will give you the answer they think you’re looking for).
+You want people who _really are using_ the beta site. Recruit participants for this kind of testing via a link on the beta site to a separate form than the one on the current site. Screen participants to make sure they’ve actually used the site (but don’t make it obvious that’s what you’re asking when screening — otherwise, people will give you the answer they think you’re looking for).
 
 ### Want to do usability testing on a new feature you’re building out?
 
@@ -68,19 +75,27 @@ You can recruit from people who expressed interest in participating in research 
 ### Leveraging the call center to inform your work
 
 **Call centers are gold mines of information** about the people you’re serving and the issues they’re having. 
-To best leverage call center data to inform and support your efforts, further analysis may be necessary beyond the aggregate (daily?) reports they currently produce.
-If you know of a particular issue that is generating high call volumes, see if you can conduct a round of interviews with agents who are taking those calls specifically. Agents like this are often incredible fonts of knowledge about customer issues because they know not only the problem, but what’s behind it.
+
+To best leverage call center data to inform and support your efforts, **further analysis may be necessary** beyond the aggregate (daily?) reports they currently produce, to identify patterns and potential areas for investigation and improvement.
+
+If you know of a particular issue that is generating high call volumes, see if you can **conduct a round of interviews with agents** who are taking those calls specifically. Agents like this are often incredible fonts of knowledge about customer issues because they know not only the problem, but what’s behind it.
 
 ### Links and references
 
 **Websites**
+
 [Usability.gov](https://www.usability.gov/) — contains many useful resources such as User Research Basics, Methods, and their Templates.
+
 [18F's Method Cards](https://methods.18f.gov/) — 18F’s own Methods site, which describes the various methods we use in research and more.
 
 **Articles**
+
 ["The 9 Rules of Design Research"](https://medium.com/mule-design/the-9-rules-of-design-research-1a273fdd1d3b) — An excellent overview from Erika Hall, a leader in the field.
-[" Interviewing Humans"](https://medium.com/research-things/interviewing-humans-fa198f809c40) — Hall’s clear and straightforward guide to conducting generative, ethnographic interviews. 
+
+[" Interviewing Humans"](https://medium.com/research-things/interviewing-humans-fa198f809c40) — Hall’s clear and straightforward guide to conducting generative, ethnographic interviews.
+
 ["Open-Ended vs. Closed-Ended Questions in User Research"](https://www.nngroup.com/articles/open-ended-questions/) — Good guidance on why to use open-ended questions in your interviews, and how to do so.
+
 ["Recruiting Your Target Audience for UX Testing with Screener Questions"](https://blog.usertesting.com/blog/screener-questions/) — This is about screener questions done via a survey rather than one-on-one in a screening phone call, but nonetheless, it provides good advice for how to think about screeners.
 
 
