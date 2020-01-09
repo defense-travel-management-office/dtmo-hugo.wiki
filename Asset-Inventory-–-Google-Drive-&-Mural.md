@@ -16,7 +16,8 @@ _Below is a list of Murals leveraged in the DTMO E&I Engagement 10/2019 – 01/2
 * Maps a content structure for the DTMO Site (focused mostly on the Traveler Handbook)
 * Updated _**01/20**_
 * **Final Doc**: [Mural](https://app.mural.co/t/gsa6/m/gsa6/1573147671239/de1a28d984b99f14254b475375967cc5bec61347) | [18F Google Drive](https://drive.google.com/open?id=1KYwMA_INu8SKKun_drD-XVL0aIUhAg5u)
-* **V2 Archive**: [Mural](https://app.mural.co/t/gsa6/m/gsa6/1578317838527/0b3f8420e6a76e85ef1be85e8f49c5cf2a317a28) | 18F Google Drive – TBD 
+* **V2 Archive**: [Mural](https://app.mural.co/t/gsa6/m/gsa6/1578317838527/0b3f8420e6a76e85ef1be85e8f49c5cf2a317a28) | [18F Google Drive](https://drive.google.com/open?id=181CU5J2wtDmASjyMGP5iS9PCA6Reqtxt)
+
 * **V1 Archive**: [Mural](https://app.mural.co/t/gsa6/m/gsa6/1576851126800/70df7b0cf1bb11457d6a154229e8894df7897a64) | [18F Google Drive](https://drive.google.com/open?id=1nXK3kf0--tO0yDT8FTNfSKkpgEvRL0sm)
 
 ### User Journey Maps – Traveler + Travel Admin 
