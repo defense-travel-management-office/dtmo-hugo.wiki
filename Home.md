@@ -5,9 +5,10 @@ This is where you'll find training documentation and resources for the DTMO webs
 Here are some things you'll find here:
 
 - [Project Glossary](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/Project-Glossary)
-- [Developer Guide](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/Developer-Guide)
+- [User Research Recommendations](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/User-Research-Recommendations)
 - [Editorial Guidelines](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/Editorial-Guidelines)
 - Page Template Cheat Sheets: ([Handbook Page](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/Handbook-Page-Cheat-Sheet) & [Landing Page](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/Landing-Page-Cheat-Sheet)) 
+- [Developer Guide](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/Developer-Guide)
 - [Asset Inventory – Google Drive & Mural](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/18F-E&I-Asset-Inventory-–-Google-Drive-&-Mural)
 - Remaining To-dos 
 
