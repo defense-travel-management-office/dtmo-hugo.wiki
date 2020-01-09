@@ -7,7 +7,7 @@
 * [Airtable Archive](https://drive.google.com/open?id=1vKsKE8Qg8DxCs-Wq5848i--i-ox_ENcj):lock:
 * DTMO – O:\General DTMO\WebSite Redesign\18F Files - E&I\Handoff Files, Complete\07 Final Deliverables\Airtable Sheets
 
-# Murals
+# Mural
 _Below is a list of Murals leveraged in the DTMO E&I Engagement 10/2019 – 01/2020_
 * [18F Google Drive](https://drive.google.com/open?id=1EqcA7KjPLrv9Ww9pw2XdDfTSqaRKqAPU) :lock:
 * DTMO – O:\General DTMO\WebSite Redesign\18F Files - E&I\Handoff Files, Complete\07 Final Deliverables\Mural PDFs
