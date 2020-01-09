@@ -38,6 +38,17 @@ There are many forms in different places referred to in different ways — conso
 * Also log and track feedback in a systematic way. Classify items as errors as needed; but also, regularly analyze the feedback (who’s it from? what’s their context? what are they trying to do?) to help inform the direction you take in your qualitative research and bolster your findings. This is a mix of quant and qual analysis (ie. some amount of analysis of what people have written to categorize it and identify patterns).
 
 
+#### The next step is to create a composite map synthesizing learnings from multiple people’s experiences. They can be comprehensive and detailed like this example:
+![Partial detail of a complex journey map created in Illustrator](https://github.com/defense-travel-management-office/dtmo-hugo/blob/master/wiki-assets/hisp-fthb-journeymap-detail.png)
+
+#### Or they can be lightweight like the two single-person journey maps we made based on interviews in round 1 of our user research:
+![Current state journey map depicting a single traveler's experience](https://github.com/defense-travel-management-office/dtmo-hugo/blob/master/wiki-assets/DTMO-currentstate-journeymap-traveler.png)
+
+![Current state journey map depicting a single authorizing officer's experience](https://github.com/defense-travel-management-office/dtmo-hugo/blob/master/wiki-assets/DTMO-currentstate-journeymap-authofficer.png)
+
+#### Note that each one has a persona, experiencing a particular scenario. 
+![Example personas and their scenarios from different journey maps](https://github.com/defense-travel-management-office/dtmo-hugo/blob/master/wiki-assets/personas-and-scenarios-for-journeymaps.png)
+
 
 ***
 **DOD traveler and traveler support experiences can get complicated. Focus your efforts by honing in on the most frequent type of _traveler_, and the most frequent type of _travel_, to start.**
