@@ -1,11 +1,11 @@
 # Google Drive
 * [18F Google Drive](https://drive.google.com/open?id=1cgvH9QaTnxgET2WJt7KczDUwACjxTfnS) :lock:
-* DTMO – TBD
+* DTMO – O:\General DTMO\WebSite Redesign\18F Files - E&I\Handoff Files, Complete
 
 # Murals
 _Below is a list of Murals leveraged in the DTMO E&I Engagement 10/2019 – 01/2020_
 * [18F Google Drive](https://drive.google.com/open?id=1EqcA7KjPLrv9Ww9pw2XdDfTSqaRKqAPU) :lock:
-* DTMO O: Drive – TBD
+* DTMO – O:\General DTMO\WebSite Redesign\18F Files - E&I\Handoff Files, Complete\07 Final Deliverables\Mural PDFs
 
 ### Roadmap
 * Vision, Objectives, Milestones and Initiatives prioritized to improve the Traveler experience with DTMO.
@@ -28,20 +28,20 @@ _Below is a list of Murals leveraged in the DTMO E&I Engagement 10/2019 – 01/2
 ### 18F E&I Engagement Prioritization 
 * Deliverables prioritized for 18F E&I Engagement
 * Updated _**12/19**_
-* [Mural](https://app.mural.co/t/gsa6/m/gsa6/1575925501082/282b2068b64b083531bcfce185d781e9851b9d02) | [18F Google Drive](https://drive.google.com/open?id=1-AuF34y0A5mQ_SDHIMWGCMTlZdK-eGxr) | DTMO Google Drive – TBD
+* [Mural](https://app.mural.co/t/gsa6/m/gsa6/1575925501082/282b2068b64b083531bcfce185d781e9851b9d02) | [18F Google Drive](https://drive.google.com/open?id=1-AuF34y0A5mQ_SDHIMWGCMTlZdK-eGxr)
 
 ### Sitemap Audit (10/2019 State)
 * Leveraged to understand the current IA and Content
 * Current State _**10/19**_
-* [Mural](https://app.mural.co/t/gsa6/m/gsa6/1572536216198/2d79ad1df44addaed6bd4febb1afc1884f0b876d) | [18F Google Drive](https://drive.google.com/open?id=17caaenRq45ujks6v5-RF3K3xHIUYbhtO) | DTMO Google Drive – TBD
+* [Mural](https://app.mural.co/t/gsa6/m/gsa6/1572536216198/2d79ad1df44addaed6bd4febb1afc1884f0b876d) | [18F Google Drive](https://drive.google.com/open?id=17caaenRq45ujks6v5-RF3K3xHIUYbhtO)
 
 ### Visual Design Analysis
 * Evaluate how some key sites/pages are styled within DOD, USWDS and DTMO
-* [Mural](https://app.mural.co/t/gsa6/m/gsa6/1573468742333/fde2d3185b2ee48b07b435d9b2622fa1668b3f41) | [18F Google Drive](https://drive.google.com/open?id=1ksilu-tN6EPyyucVRXvtMLx2Y9A7ip3u) | DTMO Google Drive – TBD
+* [Mural](https://app.mural.co/t/gsa6/m/gsa6/1573468742333/fde2d3185b2ee48b07b435d9b2622fa1668b3f41) | [18F Google Drive](https://drive.google.com/open?id=1ksilu-tN6EPyyucVRXvtMLx2Y9A7ip3u)
 
 ### Template for Breaking Down an Epic (from PM Training with Nina)
 * Breaking down an Epic in Features, steps, stories and releases + Breaking down a problem to a vision/ideas
-* [Mural](https://app.mural.co/t/gsa6/m/gsa6/1575565627740/756104213fd12077f618f858a4e1eb36bb0bae67) | [18F Google Drive](https://drive.google.com/open?id=1Xk1DGJHSJ9gbVbUhewlUdfO8YyJ5RflW) | DTMO Google Drive – TBD
+* [Mural](https://app.mural.co/t/gsa6/m/gsa6/1575565627740/756104213fd12077f618f858a4e1eb36bb0bae67) | [18F Google Drive](https://drive.google.com/open?id=1Xk1DGJHSJ9gbVbUhewlUdfO8YyJ5RflW)
 
 
 ### Key User Flows, Gaps in Knowledge and Solution Sketches
