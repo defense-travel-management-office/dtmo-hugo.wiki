@@ -109,14 +109,14 @@ If you know of a particular issue that is generating high call volumes, see if y
 
 ### Articles
 
-["The 9 Rules of Design Research"](https://medium.com/mule-design/the-9-rules-of-design-research-1a273fdd1d3b) — An excellent overview from Erika Hall, a leader in the field.
+[_The 9 Rules of Design Research_](https://medium.com/mule-design/the-9-rules-of-design-research-1a273fdd1d3b) — An excellent overview from Erika Hall, a leader in the field who wrote the popular [_Just Enough Research_](https://abookapart.com/products/just-enough-research).
 
-[" Interviewing Humans"](https://medium.com/research-things/interviewing-humans-fa198f809c40) — Hall’s clear and straightforward guide to conducting generative, ethnographic interviews.
+[_Interviewing Humans_](https://medium.com/research-things/interviewing-humans-fa198f809c40) — Hall’s clear and straightforward guide to conducting generative, ethnographic interviews.
 
-["Open-Ended vs. Closed-Ended Questions in User Research"](https://www.nngroup.com/articles/open-ended-questions/) — Good guidance on why to use open-ended questions in your interviews, and how to do so.
+[_Open-Ended vs. Closed-Ended Questions in User Research_](https://www.nngroup.com/articles/open-ended-questions/) — Good guidance on why to use open-ended questions in your interviews, and how to do so.
 
-["Recruiting Your Target Audience for UX Testing with Screener Questions"](https://blog.usertesting.com/blog/screener-questions/) — This is about screener questions done via a survey rather than one-on-one in a screening phone call, but nonetheless, it provides good advice for how to think about screeners.
+[_Recruiting Your Target Audience for UX Testing with Screener Questions_](https://blog.usertesting.com/blog/screener-questions/) — This is about screener questions done via a survey rather than one-on-one in a screening phone call, but nonetheless, it provides good advice for how to think about screeners.
 
-[Personas](https://www.ontario.ca/page/personas) — A brief personas article that’s part of Ontario (Canada)’s larger [Service Design Playbook](https://www.ontario.ca/page/service-design-playbook).
+[_Personas_](https://www.ontario.ca/page/personas) — A brief personas article that’s part of Ontario (Canada)’s larger [_Service Design Playbook_](https://www.ontario.ca/page/service-design-playbook).
 
-[Creating an experience map](https://www.gov.uk/service-manual/user-research/creating-an-experience-map) — From the gov.uk [Service Manual](https://www.gov.uk/service-manual). “Experience maps” as they are referring to them here are the same as journey maps. 
+[_Creating an experience map_](https://www.gov.uk/service-manual/user-research/creating-an-experience-map) — From the gov.uk [_Service Manual_](https://www.gov.uk/service-manual). “Experience maps” as they are referring to them here are the same as journey maps. 
