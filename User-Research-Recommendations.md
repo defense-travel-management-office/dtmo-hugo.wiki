@@ -1,11 +1,16 @@
 # User research recommendations
 
-Table of contents
+### Table of contents
+
 1. [Continue to build your understanding of your key audiences](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/User-Research-Recommendations#1-continue-to-build-your-understanding-of-your-key-audiences)
 2. [Combine this with information from your many other sources](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/User-Research-Recommendations#2-combine-this-with-information-from-your-many-other-sources)
 3. [Leverage these artifacts in multiple ways](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/User-Research-Recommendations#3-leverage-these-artifacts-in-multiple-ways)
 4. [Conduct research and testing upon launching the beta site and as you build out more features](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/User-Research-Recommendations#4-conduct-research-and-testing-upon-launching-the-beta-site-and-as-you-build-out-more-features)
 5. [Some final recommendations](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/User-Research-Recommendations#5-some-final-recommendations)
+6. [Links and references](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/User-Research-Recommendations#6-links-and-references)
+
+
+***
 
 ## 1. Continue to build your understanding of your key audiences
 
