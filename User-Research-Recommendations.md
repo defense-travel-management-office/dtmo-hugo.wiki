@@ -1,5 +1,12 @@
 # User research recommendations
 
+Table of contents
+1. [Continue to build your understanding of your key audiences](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/User-Research-Recommendations#1-continue-to-build-your-understanding-of-your-key-audiences)
+2. [Combine this with information from your many other sources](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/User-Research-Recommendations#2-combine-this-with-information-from-your-many-other-sources)
+3. [Leverage these artifacts in multiple ways](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/User-Research-Recommendations#3-leverage-these-artifacts-in-multiple-ways)
+4. [Conduct research and testing upon launching the beta site and as you build out more features](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/User-Research-Recommendations#4-conduct-research-and-testing-upon-launching-the-beta-site-and-as-you-build-out-more-features)
+5. [Some final recommendations](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/User-Research-Recommendations#5-some-final-recommendations)
+
 ## 1. Continue to build your understanding of your key audiences
 
 ### Conduct generative qualitative research sessions to fully understand the wide variety of people you are aiming to support.
@@ -80,15 +87,15 @@ To best leverage call center data to inform and support your efforts, **further 
 
 If you know of a particular issue that is generating high call volumes, see if you can **conduct a round of interviews with agents** who are taking those calls specifically. Agents like this are often incredible fonts of knowledge about customer issues because they know not only the problem, but what’s behind it.
 
-### Links and references
+## 6. Links and references
 
-**Websites**
+### Websites
 
 [Usability.gov](https://www.usability.gov/) — contains many useful resources such as User Research Basics, Methods, and their Templates.
 
 [18F's Method Cards](https://methods.18f.gov/) — 18F’s own Methods site, which describes the various methods we use in research and more.
 
-**Articles**
+### Articles
 
 ["The 9 Rules of Design Research"](https://medium.com/mule-design/the-9-rules-of-design-research-1a273fdd1d3b) — An excellent overview from Erika Hall, a leader in the field.
 
