@@ -31,5 +31,42 @@ There are many forms in different places referred to in different ways — conso
 **But also make time to interview some extremes. Designing for the extreme often ends up serving common site visitors as well.**
 
 
-3 / Leverage these artifacts in multiple ways.
+## 3. Leverage these artifacts in multiple ways
 
+### A. Use it to help you identify high priority areas for improvement that would most benefit the people you support
+
+By looking across an experience based on qualitative research, you can identify:
+* Gaps or drops between touchpoints that are often places where problems occur but go unnoticed
+* Contextual needs that weren’t evident when considered in isolation, or when based only on surveys or feedback forms
+* **Holistic solutions that address the overall experience or root problem** and can potentially replace several isolated or piecemeal efforts
+
+### B. Use it to socialize this deeper understanding of the people you support, throughout your org
+
+Print out and post the personas and journey maps in hallways — they’re often great conversation starters and attract interest. Reading and seeing a story of actual people’s experiences based on real research, backed up with data from throughout the org, crystallizes things for people and helps them truly empathize with those people. This then helps build buy-in for human-centered improvements and broader human-centered strategy.
+
+## 4. Conduct research and testing upon launching the beta site and as you build out more features
+
+**Who should you test with, and how should you find them? It depends! — on what you want to learn.**
+
+### Want to learn what people are using on the beta site and why, and any issues they’re having?
+
+You want people who really are using the beta site. Recruit participants for this kind of testing via a link on the beta site to a separate form than the one on the current site. Screen participants to make sure they’ve actually used the site (but don’t make it obvious that’s what you’re asking when screening — otherwise, people will give you the answer they think you’re looking for).
+
+### Want to do usability testing on a new feature you’re building out?
+
+You can recruit from people who expressed interest in participating in research from the current DTMO site. But make sure you’re including people who would actually use that feature, and that you can truly evaluate the feature in question. E.g. if testing instructional content, make sure they can try to do the thing it’s describing (use EWTS if needed), so you can evaluate if they’re able to do it successfully. Then, iterate on the design based on what you’ve learned. 
+
+
+## 5. Some final recommendations
+
+### Recruiting redux. Because it’s that important.
+
+**Don’t forget about snowball sampling.** At the end of every interview, particularly with a hard-to-recruit type of interviewee, ask them if they have any colleagues who might be interested in participating in a similar session. This is one of the best ways to get the right type of person for your research!
+
+**Good screening is key to good research.** Don’t be afraid to decide, after speaking with someone, that a person doesn’t fit the profile of what you’re looking for after all, and give them a polite, “Thank you! You’re not the right fit for this round but we’d love to keep you on our list for future rounds of research.”
+
+### Leveraging the call center to inform your work
+
+**Call centers are gold mines of information** about the people you’re serving and the issues they’re having. 
+To best leverage call center data to inform and support your efforts, further analysis may be necessary beyond the aggregate (daily?) reports they currently produce.
+If you know of a particular issue that is generating high call volumes, see if you can conduct a round of interviews with agents who are taking those calls specifically. Agents like this are often incredible fonts of knowledge about customer issues because they know not only the problem, but what’s behind it.
