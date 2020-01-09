@@ -37,6 +37,8 @@ There are many forms in different places referred to in different ways — conso
 * Log and track error reports in an bug tracker so you can ensure that items with clear and easy fixes are being addressed in a timely fashion.
 * Also log and track feedback in a systematic way. Classify items as errors as needed; but also, regularly analyze the feedback (who’s it from? what’s their context? what are they trying to do?) to help inform the direction you take in your qualitative research and bolster your findings. This is a mix of quant and qual analysis (ie. some amount of analysis of what people have written to categorize it and identify patterns).
 
+
+
 ***
 **DOD traveler and traveler support experiences can get complicated. Focus your efforts by honing in on the most frequent type of _traveler_, and the most frequent type of _travel_, to start.**
 
@@ -71,6 +73,9 @@ Print out and post the personas and journey maps in hallways — they’re often
 
 You want people who _really are using_ the beta site. Recruit participants for this kind of testing via a link on the beta site to a separate form than the one on the current site. Screen participants to make sure they’ve actually used the site (but don’t make it obvious that’s what you’re asking when screening — otherwise, people will give you the answer they think you’re looking for).
 
+We also suggest emailing DTAs and LDTAs to announce that the beta site has launched and contains a new resource, the Traveler’s Handbook, which they can share with the folks they support, to spread the word more widely.
+
+
 ### Want to do usability testing on a new feature you’re building out?
 
 You can recruit from people who expressed interest in participating in research from the current DTMO site. But make sure you’re including people who would actually use that feature, and that you can truly evaluate the feature in question. E.g. if testing instructional content, make sure they can try to do the thing it’s describing (use EWTS if needed), so you can evaluate if they’re able to do it successfully. Then, iterate on the design based on what you’ve learned. 
@@ -100,6 +105,8 @@ If you know of a particular issue that is generating high call volumes, see if y
 
 [18F's Method Cards](https://methods.18f.gov/) — 18F’s own Methods site, which describes the various methods we use in research and more.
 
+[The Lab@OPM’s Human-Centered Design (HCD) Discovery Field Guide](https://github.com/labopm/HCD-Guides/blob/master/HCD-Guide-Interagency-v1.5_pages.pdf) — a comprehensive guide particularly to conducting early stage generative research.
+
 ### Articles
 
 ["The 9 Rules of Design Research"](https://medium.com/mule-design/the-9-rules-of-design-research-1a273fdd1d3b) — An excellent overview from Erika Hall, a leader in the field.
@@ -110,4 +117,6 @@ If you know of a particular issue that is generating high call volumes, see if y
 
 ["Recruiting Your Target Audience for UX Testing with Screener Questions"](https://blog.usertesting.com/blog/screener-questions/) — This is about screener questions done via a survey rather than one-on-one in a screening phone call, but nonetheless, it provides good advice for how to think about screeners.
 
+[Personas](https://www.ontario.ca/page/personas) — A brief personas article that’s part of Ontario (Canada)’s larger [Service Design Playbook](https://www.ontario.ca/page/service-design-playbook).
 
+[Creating an experience map](https://www.gov.uk/service-manual/user-research/creating-an-experience-map) — From the gov.uk [Service Manual](https://www.gov.uk/service-manual). “Experience maps” as they are referring to them here are the same as journey maps. 
