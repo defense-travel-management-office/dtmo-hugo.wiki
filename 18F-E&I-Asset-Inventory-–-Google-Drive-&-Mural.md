@@ -1,8 +1,8 @@
-# E&I Google Drive Archive:
+# Google Drive
 * [18F Google Drive](https://drive.google.com/open?id=1cgvH9QaTnxgET2WJt7KczDUwACjxTfnS) :lock:
 * DTMO – TBD
 
-# Mural
+# Murals
 _Below is a list of Murals leveraged in the DTMO E&I Engagement 10/2019 – 01/2020_
 * [18F Google Drive](https://drive.google.com/open?id=1EqcA7KjPLrv9Ww9pw2XdDfTSqaRKqAPU) :lock:
 * DTMO O: Drive – TBD
