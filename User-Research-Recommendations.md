@@ -70,3 +70,17 @@ You can recruit from people who expressed interest in participating in research 
 **Call centers are gold mines of information** about the people you’re serving and the issues they’re having. 
 To best leverage call center data to inform and support your efforts, further analysis may be necessary beyond the aggregate (daily?) reports they currently produce.
 If you know of a particular issue that is generating high call volumes, see if you can conduct a round of interviews with agents who are taking those calls specifically. Agents like this are often incredible fonts of knowledge about customer issues because they know not only the problem, but what’s behind it.
+
+### Links and references
+
+**Websites**
+[Usability.gov](https://www.usability.gov/) — contains many useful resources such as User Research Basics, Methods, and their Templates.
+[18F's Method Cards](https://methods.18f.gov/) — 18F’s own Methods site, which describes the various methods we use in research and more.
+
+**Articles**
+["The 9 Rules of Design Research"](https://medium.com/mule-design/the-9-rules-of-design-research-1a273fdd1d3b) — An excellent overview from Erika Hall, a leader in the field.
+[" Interviewing Humans"](https://medium.com/research-things/interviewing-humans-fa198f809c40) — Hall’s clear and straightforward guide to conducting generative, ethnographic interviews. 
+["Open-Ended vs. Closed-Ended Questions in User Research"](https://www.nngroup.com/articles/open-ended-questions/) — Good guidance on why to use open-ended questions in your interviews, and how to do so.
+["Recruiting Your Target Audience for UX Testing with Screener Questions"](https://blog.usertesting.com/blog/screener-questions/) — This is about screener questions done via a survey rather than one-on-one in a screening phone call, but nonetheless, it provides good advice for how to think about screeners.
+
+
