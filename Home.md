@@ -9,7 +9,7 @@ Here are some things you'll find here:
 - [Editorial Guidelines](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/Editorial-Guidelines)
 - Page Template Cheat Sheets: ([Handbook Page](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/Handbook-Page-Cheat-Sheet) & [Landing Page](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/Landing-Page-Cheat-Sheet)) 
 - [Developer Guide](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/Developer-Guide)
-- [Asset Inventory – Google Drive & Mural](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/18F-E&I-Asset-Inventory-–-Google-Drive-&-Mural)
+- [Asset Inventory – Google Drive & Mural](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/18F-E&I-Asset-Archive)
 - Remaining To-dos 
 
 _Please add to the list as you create more pages!_
