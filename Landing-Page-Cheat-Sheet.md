@@ -6,8 +6,8 @@
 
 ### 1. How to automatically generate a landing page:
 
-1) Create a file in the folder that corresponds with the landing page and name the file `_index.md.` 
-- i.e. For a TDY Travel landing page, create the file in `dtmo-hugo/content/handbook/travel-tdy/`
+1) Create a file in the folder that corresponds with the landing page and name the file `_index.md` 
+- For a TDY Travel landing page, create the file in `dtmo-hugo/content/handbook/travel-tdy/`
 
 2) Paste the below front matter into your file. 
 
