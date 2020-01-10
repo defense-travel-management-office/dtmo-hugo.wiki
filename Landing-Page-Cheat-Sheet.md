@@ -1,8 +1,8 @@
 ## You have two options when creating a landing page:
 
-1) You can let the machine automatically generate one, similar to the [Book Transportation](https://github.com/defense-travel-management-office/dtmo-hugo/blob/master/content/handbook/travel-tdy/before-traveling/book-transportation/_index.md) page. 
+1) You can automatically generate a page, similar to the [Book Transportation](https://github.com/defense-travel-management-office/dtmo-hugo/blob/master/content/handbook/travel-tdy/before-traveling/book-transportation/_index.md) page. 
 
-2) Or you can manually create one, similar to the [Temporary Duty Travel (TDY)](https://github.com/defense-travel-management-office/dtmo-hugo/blob/master/content/handbook/travel-tdy/_index.md).
+2) You can manually create a page, similar to the [Temporary Duty Travel (TDY)](https://github.com/defense-travel-management-office/dtmo-hugo/blob/master/content/handbook/travel-tdy/_index.md).
 
 ### 1. How to automatically generate a landing page:
 
