@@ -1,4 +1,6 @@
+***
 # User research recommendations
+
 
 ### Table of contents:
 
@@ -8,7 +10,6 @@
 4. [Conduct research and testing upon launching the beta site and as you build out more features](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/User-Research-Recommendations#4-conduct-research-and-testing-upon-launching-the-beta-site-and-as-you-build-out-more-features)
 5. [Some final recommendations](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/User-Research-Recommendations#5-some-final-recommendations)
 6. [Links and references](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/User-Research-Recommendations#6-links-and-references)
-
 
 ***
 
@@ -23,6 +24,7 @@ Continue interviewing Travelers and DTAs, LDTAs, but also expand to Vendors, AOs
 So many people were enthusiastic to participate in round 2 of our user research, we were only able to interview a small portion of the folks we contacted — so start there. It will build a good relationship with your audience to show them that you're following up and are including them (or at least trying your best to). You have many people who WANT to participate in your research, which is exciting — it’s not always the case! 
 
 If you need more or are having a hard time recruiting a particular type of website visitor, consider: do you have lists of emails (eg. for vendors) you can contact? Also try snowball sampling from the folks you do speak with.
+
 
 ## 2. Combine this with information from your many other sources
 
