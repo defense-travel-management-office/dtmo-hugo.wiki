@@ -47,7 +47,8 @@ This is the alert body text.
 **Character limit: 1-3 sentences** <br/>
 * This one gets a special alert box.
 
-_Example: You'll need to fill out a Constructed Travel Worksheet (CTW) in DTS _only if_ you plan to drive your personal vehicle 400 miles or more.  If you're driving under 400 miles, you don't need to fill out a CTW._
+_Example: **You may need to fill out a Constructed Travel Worksheet first**<br/>
+You'll need to fill out a Constructed Travel Worksheet (CTW) in DTS _only if_ you plan to drive your personal vehicle 400 miles or more.  If you're driving under 400 miles, you don't need to fill out a CTW._
 
 # Body Content
 
