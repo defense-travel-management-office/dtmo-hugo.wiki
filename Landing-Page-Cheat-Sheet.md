@@ -1,75 +1,96 @@
-## You have two options when creating a landing page.
+## You have two options when creating a landing page:
 
-1) You can let the machine automatically create one, similar to the [Booking Travel](https://cg-3e146be5-f84c-43bb-a22a-597f44ab2c26.app.cloud.gov/preview/18f/dtmo-hugo/create-uswds-theme/handbook/travel-tdy/booking-travel/) page. 
+1) You can let the machine automatically generate one, similar to the [Book Transportation](https://github.com/defense-travel-management-office/dtmo-hugo/blob/master/content/handbook/travel-tdy/before-traveling/book-transportation/_index.md) page. 
 
-2) You can manually create one yourself, similar to the [Temporary Duty Travel (TDY)](https://cg-3e146be5-f84c-43bb-a22a-597f44ab2c26.app.cloud.gov/preview/18f/dtmo-hugo/create-uswds-theme/handbook/travel-tdy/) page.
+2) Or you can manually create one, similar to the [Temporary Duty Travel (TDY)](https://github.com/defense-travel-management-office/dtmo-hugo/blob/master/content/handbook/travel-tdy/_index.md).
 
-## 1. How to automatically generate a landing page
+### 1. How to automatically generate a landing page:
 
-1) Create a file in the landing page's folder and name it `_index.md.` 
+1) Create a file in the folder that corresponds with the landing page and name the file `_index.md.` 
+- i.e. For a TDY Travel landing page, create the file in `dtmo-hugo/content/handbook/travel-tdy/`
 
-2) Paste the below into your file. 
+2) Paste the below front matter into your file. 
 
 ```
 ---
-title: Before Traveling
-layout: landingPage
-description: This is where you'll find information on how to book flights, rail tickets, or reserve a rental car. 
+title: "This is the title"
+layout: "landingPage"
+description: "Give a brief description." 
 ---
 ```
 
 - `title` is the tile of your page
 - `layout` should be `landingpage` 
-- `description` is an optional description that will appear on this page as well as on its parent page
+- `description` is a brief description that will appear on this page as well as on its parent page.
 
 
-## 2. How to manually create a landing page
+### 2. How to manually create a landing page:
 
 You may want to manually create a landing page if you feel like it needs a little more curating then what the machine will generate. 
 
-1) Create a file in the landing page's folder and name it `_index.md.` 
+1) Create a file in the folder that corresponds with the landing page and name the file `_index.md.` 
+- i.e. For a TDY Travel landing page, create the file in `dtmo-hugo/content/handbook/travel-tdy/` 
 
-2) Paste the below into your file. 
+2) Paste the below front matter into your file. 
 
 ```
 ---
-title: "Temporary Duty (TDY) Travel 101"
+title: "This the title"
 layout: "content"
-description: "TDY Travel 101"
+description: "This is a brief description."
 ---
 ```
 
 - `title` is the tile of your page
 - `layout` should be `content` 
-- `description` is an optional description that will appear on this page as well as on its parent pages 
+- `description` is a brief description that will appear on this page as well as on its parent page.
+
+3) Underneath the front matter, add the title, brief overview, and links to child pages. See shortcode below.
+
+#### Title 
+
+```
+# Title
+```
+
+_Examples: How to Book Lodging, Temporary Duty Travel (TDY), and Government Travel Charge Card (GTCC)_
+
+#### Brief overview   
+
+```
+## Brief overview  
+```
+_Example: Constructed travel is when you'd prefer to take a different mode of transportation (ie rental car or rail) from what your Authorizing Official (AO) authorized you to take (ie commercial air)._
+
+#### Links to child pages  
 
 
-3) Use the below template: 
+```
+## 1. Parent page
+
+- [Child page](Link): 1-sentence description
+- [Child page](Link): 1-sentence description
+- [Child page](Link): 1-sentence description
+```
+
+**1. Parent page**
+
+- [Child page](Link): 1-sentence description
+- [Child page](Link): 1-sentence description
+- [Child page](Link): 1-sentence description
+
+**2. Another parent page**
+
+- [Child page](Link): 1-sentence description
+- [Child page](Link): 1-sentence description
 
 
-# Landing Page title
-
-Brief Description
-
-
-## 1. Child page
+**3. Another child page**
 
 - [Grandchild page](Link): 1-sentence description
 - [Grandchild page](Link): 1-sentence description
-- [Grandchild page](Link): 1-sentence description
 
-## 2. Another child page
-
-- [Grandchild page](Link): 1-sentence description
-- [Grandchild page](Link): 1-sentence description
-
-
-## 3. Another child page
-
-- [Grandchild page](Link): 1-sentence description
-- [Grandchild page](Link): 1-sentence description
-
-## 4. Another child page
+**4. Another child page**
 
 - [Grandchild page](Link): 1-sentence description
 - [Grandchild page](Link): 1-sentence description
