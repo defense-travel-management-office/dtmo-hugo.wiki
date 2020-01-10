@@ -8,7 +8,7 @@ Here are some things you'll find here:
 - [User Research Recommendations](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/User-Research-Recommendations)
 - [Information Architecture](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/Information-Architecture)
 - [Content Models](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/Content-Models)
-- [Visual Design — USWDS Style Recommendations](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/Visual-Design-%E2%80%94%C2%A0USWDS-Style-Recommendations)
+- [Visual Design — USWDS Style Recommendations](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/Visual-Design---USWDS-Style-Recommendations)
 - [Editorial Guidelines](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/Editorial-Guidelines)
 - Page Template Cheat Sheets: [Handbook Page](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/Handbook-Page-Cheat-Sheet) & [Landing Page](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/Landing-Page-Cheat-Sheet)
 - [Developer Guide](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/Developer-Guide)
