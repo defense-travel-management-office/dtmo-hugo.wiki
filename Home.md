@@ -6,6 +6,7 @@ Here are some things you'll find here:
 
 - [Project Glossary](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/Project-Glossary)
 - [User Research Recommendations](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/User-Research-Recommendations)
+- [Information Architecture](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/Information-Architecture)
 - [Editorial Guidelines](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/Editorial-Guidelines)
 - Page Template Cheat Sheets: [Handbook Page](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/Handbook-Page-Cheat-Sheet) & [Landing Page](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/Landing-Page-Cheat-Sheet)
 - [Developer Guide](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/Developer-Guide)
