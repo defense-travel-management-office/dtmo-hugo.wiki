@@ -2,6 +2,16 @@
 * [18F DTMO E&I Google Drive](https://drive.google.com/open?id=1cgvH9QaTnxgET2WJt7KczDUwACjxTfnS) :lock:
 * DTMO – O:\General DTMO\WebSite Redesign\18F Files - E&I\Handoff Files, Complete
 
+### Folders
+* 00 – General Project / Team Docs – [18F Google Drive](https://drive.google.com/open?id=1Z6VzdV1xMEutbXPZE6MK5T-KCy2b-XTu) :lock:
+* 01 – Onsite Documentation - [18F Google Drive](https://drive.google.com/open?id=11H5eZ3PA62sPDAWnPiCWJjNyysGEgAan) :lock:
+* 02 – Research/Partner Materials - [18F Google Drive](https://drive.google.com/open?id=1sDalwHYrdn2kPHpYSvLw-H9lg_ZO7irC) :lock:
+* 03 – Sprint Deliverables – [18F Google Drive](https://drive.google.com/open?id=11IEY3ASFCVWkQ774nrIn8QN8rmvhAUOO) :lock:
+* 04 – Content – [18F Google Drive](https://drive.google.com/open?id=1UhyMUnNRnlcMDbuZmFAK5haSwNk8NaU1) :lock:
+* 05 – Design – [18F Google Drive](https://drive.google.com/open?id=1bRA-sYLntoDG-K5FCb-4Fec8DZTIlaqR) :lock:
+* 06 – Product Management Coaching – [18F Google Drive](https://drive.google.com/open?id=1uQILzOKXt848WOtd7RaMJzhGL067KuM-) :lock:
+* 07 – Final Deliverables – [18F Google Drive](https://drive.google.com/open?id=1cLj_2IFCzER08ACONaj_hmr9hacZSXDI) :lock:
+
 # Airtable
 * [Airtable Links](https://docs.google.com/document/d/1GSvmcu_msh-x-FTnVcYfKUkYnuDQamM4Asj3xat4ons/edit?usp=sharing):lock:
 * [Airtable Archive](https://drive.google.com/open?id=1vKsKE8Qg8DxCs-Wq5848i--i-ox_ENcj):lock:
