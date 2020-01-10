@@ -40,7 +40,7 @@ _Example: Constructed travel is when you'd prefer to take a different mode of tr
 
 ```
 {{% alert heading="This is the alert heading text" type="warning" %}}
-Here's the short code for the alert box.
+This is the alert body text.
 {{% /alert %}}
 ```
 
