@@ -4,7 +4,7 @@
 US Web Design System homepage: https://designsystem.digital.gov/ 
 
 ##### Some example sites that use the USWDS:
-* https://findtreatment.gov/, https://pra.digital.gov/ — sites built recently by 18F. These are less complex than DTMO but are good to look at for examples of how you can customize the global and side nav bars.
+* https://findtreatment.gov/, https://pra.digital.gov/ — sites built recently by 18F. These are less complex than DTMO but are good to look at for examples of how you can customize the overall look and feel of the USWDS styles, especially in the global and side nav bars.
 
 * https://www.move.mil/, https://www.performance.gov/ — these sites are more content-heavy examples of a USWDS implementation.
 
