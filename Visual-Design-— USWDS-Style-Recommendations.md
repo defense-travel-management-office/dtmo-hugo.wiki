@@ -1,4 +1,4 @@
-[USWDS Style Recommendations (without images) (PDF)](https://github.com/defense-travel-management-office/dtmo-hugo/blob/master/wiki-assets/DTMO-uswds-sketch-v2.6-noimages.pdf) for the file with all images, please see the O: drive.
+[USWDS Style Recommendations (without images) (PDF)](https://github.com/defense-travel-management-office/dtmo-hugo/blob/master/wiki-assets/DTMO-uswds-sketch-v2.6-noimages.pdf) for the version containing all images, please see the O: drive.
 
 ### USWDS-related resources
 US Web Design System homepage: https://designsystem.digital.gov/ 
